@@ -20,7 +20,7 @@ window.__ROST = {
  "Vad är en risk med genmodifierade grödor?": "c29ec556bc",
  "En risk som forskare diskuterar är att gener från grödan kan sprida sig med pollen till vilda släktingar.": "0ab2c77936",
  "Varför odlar man Bt-majs?": "272bbfa710",
- "Bt-majs har fått en gen som gör att växten själv stöter bort vissa skadeinsekter, så att mindre insektsmedel behövs.": "cf0100f313",
+ "Bt-majs har fått en gen från en bakterie, så att växten själv bildar ett ämne som är giftigt för vissa skadeinsekter. Då behövs mindre insektsmedel.": "cd8dfb3820",
  "Vad är en risk med ett gentest?": "450f82f1c5",
  "Ett gentest visar oftast en ökad risk, inte ett säkert utfall. Resultatet kan missförstås och skapa oro.": "fe7a8a7279",
  "Ett gentest av ett foster visar en sjukdom. Vad är den svåra frågan?": "1ce730f441",
